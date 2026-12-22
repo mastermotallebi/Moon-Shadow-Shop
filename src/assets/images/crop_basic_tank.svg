@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F5F1F2"/>
+  <ellipse cx="200" cy="340" rx="108" ry="12" fill="#E6DADF" opacity="0.7"/>
+  <!-- Square-neck ribbed basic crop tank -->
+  <path d="M138 78 L158 78 L158 128 C158 136 164 140 172 140 L228 140 C236 140 242 136 242 128 L242 78 L262 78 L272 178 C275 215 268 272 260 318 L140 318 C132 272 125 215 128 178 Z" fill="#2A272B"/>
+  <path d="M138 78 L158 78 L158 128 C158 136 164 140 172 140 L228 140 C236 140 242 136 242 128 L242 78 L262 78 L272 178 C275 215 268 272 260 318 L140 318 C132 272 125 215 128 178 Z" stroke="#181619" stroke-width="2"/>
+  <!-- Subtle rib lines -->
+  <g stroke="#3F3A41" stroke-width="1.2" opacity="0.7">
+    <path d="M150 156 L152 315"/>
+    <path d="M164 156 L165 315"/>
+    <path d="M178 156 L178 315"/>
+    <path d="M192 156 L192 315"/>
+    <path d="M208 156 L208 315"/>
+    <path d="M222 156 L222 315"/>
+    <path d="M236 156 L235 315"/>
+    <path d="M250 156 L248 315"/>
+  </g>
+  <!-- Bottom hem stitch -->
+  <path d="M140 307 L260 307" stroke="#4D464F" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- Soft blush woven neck label -->
+  <rect x="184" y="144" width="32" height="10" rx="2" fill="#EBD5DC" opacity="0.35"/>
+  <!-- Subtle highlight -->
+  <path d="M142 90 L152 138" stroke="#FFFFFF" stroke-width="1.2" opacity="0.16" stroke-linecap="round"/>
+</svg>

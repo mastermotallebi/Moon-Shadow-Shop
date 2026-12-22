@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F5F1F2"/>
+  <ellipse cx="200" cy="340" rx="108" ry="12" fill="#E6DADF" opacity="0.7"/>
+  <!-- Halter straps -->
+  <path d="M148 148 Q166 96 184 72 L198 72 Q178 106 164 152 Z" fill="#6E8298" stroke="#4D5F73" stroke-width="1.6"/>
+  <path d="M252 148 Q234 96 216 72 L202 72 Q222 106 236 152 Z" fill="#6E8298" stroke="#4D5F73" stroke-width="1.6"/>
+  <!-- Denim corset body -->
+  <path d="M126 156 Q165 130 200 162 Q235 130 274 156 L262 292 Q200 322 138 292 Z" fill="#7C90A6" stroke="#4A5B6E" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Lighter wash center highlights -->
+  <path d="M150 164 L156 286" stroke="#9EB0C4" stroke-width="10" opacity="0.4" stroke-linecap="round"/>
+  <path d="M250 164 L244 286" stroke="#9EB0C4" stroke-width="10" opacity="0.4" stroke-linecap="round"/>
+  <!-- Topstitching boning seams -->
+  <path d="M174 150 L170 302" stroke="#D5DFE8" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <path d="M226 150 L230 302" stroke="#D5DFE8" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <path d="M200 162 L200 308" stroke="#D5DFE8" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <!-- Metal pearl-silver snap buttons -->
+  <circle cx="200" cy="184" r="4" fill="#ECEEF0" stroke="#4A5B6E" stroke-width="1.2"/>
+  <circle cx="200" cy="212" r="4" fill="#ECEEF0" stroke="#4A5B6E" stroke-width="1.2"/>
+  <circle cx="200" cy="240" r="4" fill="#ECEEF0" stroke="#4A5B6E" stroke-width="1.2"/>
+  <circle cx="200" cy="268" r="4" fill="#ECEEF0" stroke="#4A5B6E" stroke-width="1.2"/>
+  <!-- Hem stitch -->
+  <path d="M138 286 Q200 314 262 286" stroke="#D5DFE8" stroke-width="1.4" stroke-dasharray="4 3"/>
+</svg>

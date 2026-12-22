@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F5F1F2"/>
+  <ellipse cx="200" cy="342" rx="126" ry="13" fill="#E6DADF" opacity="0.75"/>
+  <!-- Inner bandeau crop -->
+  <path d="M145 148 Q200 162 255 148 L250 250 L150 250 Z" fill="#F6DCE4" stroke="#C89AA9" stroke-width="1.5"/>
+  <!-- Balletcore sheer wrap sleeves & crossover front -->
+  <path d="M128 96 L158 96 L188 214 L256 122 L274 100 L334 256 L298 270 L264 178 L254 276 L146 276 L136 178 L102 270 L66 256 Z" fill="#FFFBFB" stroke="#D8C9CE" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Right crossover panel -->
+  <path d="M272 96 L242 96 L154 228 L152 276 L248 276 L254 202 Z" fill="#FCF7F9" stroke="#D8C9CE" stroke-width="1.8" opacity="0.95"/>
+  <!-- Left crossover panel -->
+  <path d="M128 96 L158 96 L246 228 L248 276 L146 276 L146 196 Z" fill="#FFFDFE" stroke="#D8C9CE" stroke-width="1.8" opacity="0.94"/>
+  <!-- Satin waist ribbon tie -->
+  <path d="M144 268 L256 268" stroke="#A45B72" stroke-width="4" stroke-linecap="round"/>
+  <path d="M198 268 C176 252 166 266 178 278 C188 286 196 274 198 268 Z" fill="#D5A6B5" stroke="#A45B72" stroke-width="1.4"/>
+  <path d="M202 268 C224 252 234 266 222 278 C212 286 204 274 202 268 Z" fill="#D5A6B5" stroke="#A45B72" stroke-width="1.4"/>
+  <path d="M196 274 L178 320 M204 274 L222 320" stroke="#A45B72" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="200" cy="268" r="4.5" fill="#A45B72"/>
+</svg>

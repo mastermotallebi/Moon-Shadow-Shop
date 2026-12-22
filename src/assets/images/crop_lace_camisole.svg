@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F5F1F2"/>
+  <ellipse cx="200" cy="340" rx="108" ry="12" fill="#E6DADF" opacity="0.75"/>
+  <!-- Thin spaghetti straps -->
+  <path d="M150 84 L150 142 M250 84 L250 142" stroke="#D9BFC7" stroke-width="3" stroke-linecap="round"/>
+  <!-- Satin camisole body -->
+  <path d="M136 146 Q168 124 200 156 Q232 124 264 146 L270 302 Q200 318 130 302 Z" fill="#F8EAEF" stroke="#CFAEB9" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Soft silk drape shadows -->
+  <path d="M152 178 Q190 202 222 180" stroke="#E4C8D2" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <path d="M148 228 Q200 248 248 226" stroke="#E4C8D2" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <!-- Delicate scalloped lace neckline -->
+  <path d="M136 146 C144 134 156 128 168 134 C180 140 190 150 200 156 C210 150 220 140 232 134 C244 128 256 134 264 146" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M136 146 C144 134 156 128 168 134 C180 140 190 150 200 156 C210 150 220 140 232 134 C244 128 256 134 264 146" stroke="#D7BCC5" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <!-- Scalloped lace hem -->
+  <path d="M130 300 Q145 314 160 302 Q175 314 190 304 Q205 314 220 304 Q235 314 250 302 Q265 314 270 300" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M130 300 Q145 314 160 302 Q175 314 190 304 Q205 314 220 304 Q235 314 250 302 Q265 314 270 300" stroke="#D7BCC5" stroke-width="1.4"/>
+  <!-- Tiny center satin bow -->
+  <circle cx="200" cy="160" r="3" fill="#A45B72"/>
+  <path d="M200 160 L190 154 L190 165 Z M200 160 L210 154 L210 165 Z" fill="#C4879B"/>
+  <path d="M198 162 L194 178 M202 162 L206 178" stroke="#A45B72" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

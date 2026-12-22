@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F5F1F2"/>
+  <ellipse cx="200" cy="340" rx="128" ry="12" fill="#E6DADF" opacity="0.7"/>
+  <!-- Inner seamless crop bandeau (soft ivory) -->
+  <rect x="136" y="156" width="128" height="106" rx="10" fill="#FFFDFD" stroke="#DBD1D4" stroke-width="1.8"/>
+  <path d="M136 168 L264 168 M136 250 L264 250" stroke="#E8DFE2" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <!-- Layered cropped bolero shrug (warm taupe knit) -->
+  <path d="M62 292 L96 108 C102 88 118 82 138 82 L156 82 Q152 146 142 182 L106 182 L88 296 Z" fill="#B6A5AA" stroke="#8E7A80" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M338 292 L304 108 C298 88 282 82 262 82 L244 82 Q248 146 258 182 L294 182 L312 296 Z" fill="#B6A5AA" stroke="#8E7A80" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Back collar curve -->
+  <path d="M138 82 Q200 100 262 82 L256 108 Q200 122 144 108 Z" fill="#A6949A" stroke="#8E7A80" stroke-width="1.6"/>
+  <!-- Ribbed cuffs -->
+  <path d="M62 282 L90 286 M338 282 L310 286" stroke="#8E7A80" stroke-width="2"/>
+  <path d="M144 114 C166 150 234 150 256 114" stroke="#E8DFE2" stroke-width="1.2" opacity="0.6"/>
+</svg>
